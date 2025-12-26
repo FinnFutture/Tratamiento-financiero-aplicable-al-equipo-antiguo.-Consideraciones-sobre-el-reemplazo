@@ -1,0 +1,1 @@
+# Tratamiento-financiero-aplicable-al-equipo-antiguo.-Consideraciones-sobre-el-reemplazo
