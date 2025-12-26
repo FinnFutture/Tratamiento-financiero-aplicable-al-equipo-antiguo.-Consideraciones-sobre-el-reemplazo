@@ -1,1 +1,2 @@
 # Tratamiento-financiero-aplicable-al-equipo-antiguo.-Consideraciones-sobre-el-reemplazo
+Si la realización del proyecto supone la sustitución de un equipo en uso, se debe registrar en el movimiento de los flujos netos la repercusión que en los mismos produzca tal decisión. Pero previamente al análisis que se deriva de las distintas situaciones, debe recordarse que es viable adoptar a respecto dos criterios diferentes: o reducir el volumen de la inversión original o bien incrementar los flujos netos, por el valor que en definitiva se determine.
